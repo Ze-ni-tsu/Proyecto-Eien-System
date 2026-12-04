@@ -5,7 +5,7 @@
 | **Fase** | **Título** | **Fecha inicio planificada** AAAA-MM-DD | **Fecha fin planificada** AAAA-MM-DD | **Finalizada** |
 | :---: | :---: | :---: | :---: | :---: |
 | **0** | Fundamentos y entorno | 2026-11-21 | 2026-12-06 | ✅ |
-| **1** | Idea y levantamiento de información | 2026-12-07 | 2026-12-20 | ❌ |
+| **1** | Idea y levantamiento de información | 2026-12-07 | 2026-12-20 | 🔄️ |
 | **2** | Especificación de requisitos IEEE 830 | 2026-12-21 | 2027-01-10 | ❌ |
 | **3** | Propuesta técnica y planeación | 2027-01-11 | 2027-01-24 | ❌ |
 | **4** | Análisis y modelado | 2027-01-25 | 2027-02-07 | ❌ |
@@ -65,3 +65,7 @@ Mayor desviación: Python básico, plan 8 h y real 2,4 h (−5,6 h), por tener c
 
 - Evaluar `UNIQUE` en `asignaciones` (se decide en la Fase 5).
 - Riesgo: avanzar a un ritmo que no pueda sostener. Acción: mantener 9 h semanales.
+
+## Fase 1 · Idea y levantamiento de información (cierre real: 2026-12-20)
+
+**Periodo real:** 2026-12-04 a 2026-12-20
