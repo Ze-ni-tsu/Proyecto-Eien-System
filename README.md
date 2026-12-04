@@ -24,4 +24,4 @@ El nombre viene del Japonés **永遠 (eien)**, “eternidad”.
 
 | **Estado** | **Última Fecha Actualización** (dd/mm/aaaa) |
 | :---: | :---: |
-| **En construcción** | 24/11/2026 |
+| **En construcción** | 04/12/2026 |
