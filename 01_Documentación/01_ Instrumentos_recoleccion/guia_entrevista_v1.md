@@ -1,11 +1,19 @@
-# Guía de entrevista · Eien-System · v1
+# Guía de entrevista · Eien-System · v2
 
 **Objetivo:** entender cómo funciona hoy el proceso de envío de paquetes
 (registro, asignación, entrega y seguimiento) desde la experiencia de quien lo vive.
-**Duración:** 20 a 25 minutos.
-**Registro:** notas escritas, sin grabar, anónimas, **A1**: Remitente, **A2**: Destinatario, **A3**:Repartidor, **O#**: Observación.
+**Duración:** versión completa, 30 a 35 minutos. Versión corta, 5 a 10 minutos
+(solo las preguntas marcadas con ★).
+**Registro:** notas escritas, sin grabar y anónimas.
 
-## 1. Presentación y consentimiento (leer en voz alta)
+## Códigos de fuente (tipo + número + rol)
+
+- **Tipo:** E = entrevista a un tercero · A = autoentrevista · O = observación
+- **Rol:** REM = remitente · DES = destinatario · ENT = quien entrega · REC = recepción en destino
+- Ejemplos: `A1-ENT`, `A2-DES`, `O1-REC`, `E1-REM`.
+- Una autoentrevista solo se hace en un rol que de verdad se vivió.
+
+## 1. Presentación y consentimiento (leer en voz alta a terceros)
 
 "Gracias por tu tiempo. Soy estudiante de Análisis y Desarrollo de Software del SENA
 y, para mi proyecto de grado, estoy diseñando un sistema para gestionar envíos.
@@ -16,48 +24,85 @@ datos de contacto. Puedes saltarte una pregunta o parar cuando quieras.
 
 ## 2. Calentamiento
 
-1. ¿Cuál es tu relación con los envíos de paquetes (envías, recibes o entregas) y desde hace cuánto?
-2. Cuéntame cómo es un día realizando tus funciones desde que llegas hasta que sales.
+- **P01 ★** ¿Cuál es tu relación con los envíos (envías, recibes, entregas o recibes mercancía) y desde hace cuánto?
+- **P02** Descríbeme una jornada o una semana típica en tu relación con los envíos: ¿qué haces primero y qué sigue?
 
 ## 3. Preguntas centrales
 
-**Registro o recepción**
-3. Cuéntame la última vez que registraste, enviaste o recibiste un paquete, paso por paso.
-4. ¿Qué información se pide o se revisa en ese momento? ¿Alguna vez faltó o estuvo mal? ¿Qué pasó?
-5. ¿Alguna vez detectaste que la caja o el paquete estaba en mal estado? ¿Como solucionaste ese incidente?
+**Registro o recepción:**
 
-**Asignación y ruta**
-6. ¿Cómo se asignan las rutas y el paquete a los repartidores? Dame un ejemplo reciente.
-7. ¿Como se valida que la ruta y mercancia asignada si haya sido recogida por el repartidor encargado?
-8. ¿Como verifican que un paquete no se haya enviado en otra ruta diferente?
+- **P03 ★** Cuéntame la última vez que registraste, enviaste o recibiste un paquete, paso por paso.
+- **P04** ¿Qué información se pide o se revisa en ese momento?
+- **P05** Cuéntame alguna situación en la que un paquete estuvo en mal estado o con datos incompletos. ¿Qué ocurrió?
 
-**Entrega y evidencia**
-9. Cuéntame cómo fue la última entrega que recuerdes, de principio a fin.
-10. ¿Cómo queda constancia de que se entregó? ¿Alguna vez hubo dudas?
+**Asignación y ruta:**
 
-**Novedades**
-11. Háblame de la última vez que algo salió mal. ¿Qué pasó, cómo se resolvió y cuánto tardó?
+- **P06** (si aplica) Cuéntame cómo se asignó o recibiste tu última ruta o carga: ¿quién decidió qué paquetes iban y por dónde?
+- **P07** Háblame de la última vez que un paquete no llegó a donde debía, llegó tarde o a una persona equivocada. ¿Qué ocurrió?
 
-**Seguimiento y herramientas**
-12. ¿Cómo se sabe dónde va un paquete? ¿Alguna vez algun destinatario preguntó por el estado o la ubicación de su paquete (Si/No)? En caso de si, ¿Como se logró darle respuesta a su inquietud?
-13. ¿Qué herramientas usas hoy (apps, papel, mensajes) para el desarrollo de tus funciones? ¿Qué te sirve y qué no?
+**Entrega y evidencia:**
 
-**Problemas y deseos**
-14. De todo lo que me contaste, ¿qué te hace perder más tiempo o más te molesta?
-15. Si pudieras cambiar una sola cosa del proceso, ¿cuál sería y por qué?
+- **P08 ★** Cuéntame cómo fue la última entrega que recuerdes, de principio a fin.
+- **P09** ¿Cómo quedó constancia de que se entregó? ¿Alguna vez hubo dudas sobre eso?
+
+**Novedades:**
+
+- **P10 ★** Háblame de la última vez que algo salió mal. ¿Qué pasó, cómo se resolvió y cuánto tardó?
+- **P11** Cuéntame qué pasó la última vez que el destinatario no estaba o no se encontró la dirección.
+
+**Seguimiento y herramientas:**
+
+- **P12** Cuéntame la última vez que alguien preguntó dónde estaba un paquete. ¿Qué pasó?
+- **P13 ★** ¿Qué herramientas usas hoy (apps, papel, mensajes) y qué te sirve o no de cada una?
+
+**Problemas y deseos:**
+
+- **P14** De todo lo que me contaste, ¿qué te hace perder más tiempo o te molesta más?
+- **P15 ★** Si pudieras cambiar una sola cosa del proceso, ¿cuál sería y por qué?
 
 ## 4. Preguntas adicionales por rol
 
-**Remitente:** ¿Cómo preparas y entregas un paquete para envío? ¿Qué haces si un cliente reclama?
-**Destinatario:** ¿Cómo sabes cuándo llega? ¿Qué haces si no estás? ¿Cómo confirmas que está completo?
-**Quien entrega:** ¿Cómo recibes los datos del pedido? ¿Cómo planeas tu ruta y qué pasa si hay un cambio? ¿Cómo cierras una entrega? ¿Qué haces si no hay internet o no encuentras la dirección?
+**REM:**
 
-## 5. Sondeos (usar según haga falta)
+- **P16** Cuéntame cómo preparas un paquete, desde que lo tienes hasta que lo entregas a quien lo lleva.
+- **P17** Cuéntame la última vez que un cliente reclamó por un envío. ¿Qué hiciste?
 
-"¿Y luego qué pasó?" · "¿Cuánto tardó?" · "¿Cómo lo resolviste?" · "¿Me das un ejemplo?" · "¿Por qué?"
+**DES:**
+
+- **P18** Cuéntame cómo te enteraste la última vez de que tu paquete iba a llegar.
+- **P19** Cuéntame qué hiciste la última vez que no estabas cuando llegó.
+- **P20** ¿Qué revisaste al recibirlo y qué hiciste cuando algo no estaba bien?
+
+**ENT:**
+
+- **P21** Cuéntame cómo te llegaron los datos de tu último pedido.
+- **P22** Cuéntame cómo planeaste tu última ruta y qué hiciste cuando algo cambió.
+- **P23** Cuéntame cómo cerraste tu última entrega.
+- **P24** Cuéntame qué hiciste la última vez que no había internet o no encontraste la dirección.
+
+**REC:**
+
+- **P25** Cuéntame cómo fue tu última recepción de mercancía: qué se revisó, qué se registró y quién firmó.
+
+## 5. Sondeos
+
+**Generales:** "¿Y luego qué pasó?" · "¿Cuánto tardó?" · "¿Cómo lo resolviste?" · "¿Me das un ejemplo?" · "¿Por qué?"
+
+**De control (solo si el tema no salió solo en P05 a P07):**
+
+- "¿Cómo se comprueba que quien recoge los paquetes es el encargado de esa ruta?"
+- "¿Cómo se evita que un paquete salga por una ruta equivocada?"
+- "¿Cómo se revisa el estado de la caja al recibirla?"
 
 ## 6. Cierre
 
-1. ¿Hay algo que no te pregunté y que debería saber?
-2. ¿Conoces a alguien más a quien pueda hacerle unas preguntas?
+- **P26** ¿Hay algo que no te pregunté y que debería saber?
+- **P27** ¿Conoces a alguien más a quien pueda hacerle unas preguntas?
 Agradecer.
+
+## Control de cambios
+
+| Versión | Fecha | Cambios y motivo |
+| :---: | :---: | :---: |
+| v2 | 2026-12-06 | Se reformularon P05 y P12 (de cerradas a historias). Las preguntas de validación de recogida y ruta pasaron a sondeos de control para no inducir, y se agregó P07, abierta. Se separaron las preguntas con varias ideas. Se cambiaron los códigos a tipo + rol. Se numeró todo de forma continua. Se ajustó la duración y se creó la versión corta. Se amplió «Novedades» y se corrigió la ortografía. |
+| v1 | 2026-12-05 | Versión inicial. |
