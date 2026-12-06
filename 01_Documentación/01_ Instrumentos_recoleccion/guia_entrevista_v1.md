@@ -53,7 +53,7 @@ datos de contacto. Puedes saltarte una pregunta o parar cuando quieras.
 **Seguimiento y herramientas:**
 
 - **P12** Cuéntame la última vez que alguien preguntó dónde estaba un paquete. ¿Qué pasó?
-- **P13 ★** ¿Qué herramientas usas hoy (apps, papel, mensajes) y qué te sirve o no de cada una?
+- **P13 ★** ¿Qué herramientas usas hoy (apps, papel, mensajes, otras) y qué te sirve o no de cada una?
 
 **Problemas y deseos:**
 
@@ -105,4 +105,4 @@ Agradecer.
 | Versión | Fecha | Cambios y motivo |
 | :---: | :---: | :---: |
 | v2 | 2026-12-06 | Se reformularon P05 y P12 (de cerradas a historias). Las preguntas de validación de recogida y ruta pasaron a sondeos de control para no inducir, y se agregó P07, abierta. Se separaron las preguntas con varias ideas. Se cambiaron los códigos a tipo + rol. Se numeró todo de forma continua. Se ajustó la duración y se creó la versión corta. Se amplió «Novedades» y se corrigió la ortografía. |
-| v1 | 2026-12-05 | Versión inicial. |
+| v1 | 2026-12-06 | Versión inicial. |
