@@ -20,9 +20,10 @@
 
 ## Actores y qué hace cada uno
 
-- **Conductor del camión:** entrega el documento y baja las estibas.
-- **Quien recibe en tienda (el autor y el equipo):** anota nombre y placa, cuenta, reporta diferencias y confirma en la web.
-- **Encargado de tienda, supervisor y jefe de zona:** escalan las novedades de pedidos que no llegan.
+- **Conductor del camión:** entrega el documento de despacho y baja las estibas.
+- **Asistente de ventas (el autor):** recibe el documento y anota el nombre del conductor y la placa.
+- **Detreo (conteo):** lo hace **una sola persona**: el encargado de la tienda en ese momento o el supervisor si está presente. Nadie más participa.
+- **Encargado, supervisor y jefe de zona:** escalan las novedades de pedidos que no llegan.
 - **Central:** recibe los reportes y rastrea las diferencias.
 
 ## Herramientas y sistemas usados
@@ -44,6 +45,9 @@
 
 - Detreo: de 3 a 4 horas, o más en días de mucho flujo de clientes (aprox.).
 - Escalamiento de un pedido que no llega: de 1 hora hasta 1 día (aprox.).
+- Frecuencia: de 2 a 3 camiones por semana; un camión trae hasta 6 o 7 estibas (aprox.).
+- Momento: normalmente en turno de tarde, desde las 15:00 hasta que el camión termina de descargar; muy rara vez en la apertura de las 7:00.
+- Cálculo del redactor (no dicho por el autor): 2 a 3 camiones por semana × 3 a 4 horas de detreo son unas 6 a 12 horas semanales de conteo manual por tienda.
 
 ## Novedades frecuentes y cómo se manejan
 
@@ -93,15 +97,21 @@
 ## Hipótesis por validar (no dichas por el autor)
 
 - Registro de las unidades dañadas o retiradas en la recepción (P10).
+- El conteo depende de una sola persona (encargado o supervisor): posible cuello de botella.
 
-## Por aclarar (sondeos pendientes)
+## Respuestas a sondeos (2026-12-07)
 
-- O1-S1: frecuencia aproximada de los camiones (por día o semana) y cuántas estibas o unidades trae uno típico.
-- O1-S2: en qué momento del turno se recibía y cuántas personas participaban en el detreo.
-- O1-S3: ¿qué hacía exactamente el PDA aparte de pedir? ¿Alguna vez se usó para verificar lo recibido?
+- **O1-S1:** 2 a 3 camiones por semana; hasta 6 o 7 estibas por camión.
+- **O1-S2:** turno de tarde (desde las 15:00 hasta terminar la descarga), muy rara vez en apertura; en el detreo participa solo una persona (el encargado o el supervisor).
+- **O1-S3:** el PDA solo sirve para pedir; no tiene ninguna función adicional (no participa en la verificación de lo recibido).
+
+## Pendientes de aclarar
+
+- Ninguno crítico.
 
 ## Control de cambios
 
 | Fecha | Cambio |
 | :---: | :---: |
+| 2026-12-07 | Se agregaron las respuestas a O1-S1, O1-S2 y O1-S3. |
 | 2026-12-07 | Versión inicial. |
