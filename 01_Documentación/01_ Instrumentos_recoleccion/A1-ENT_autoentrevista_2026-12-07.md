@@ -54,6 +54,13 @@
 - **P26:** El caucho del freno trasero de la moto quedó mal puesto y se bloqueó. Avisó a remitente y destinatario, un mecánico lo arregló y terminó la entrega.
 - **P28 y P29:** N/A.
 
+## Respuestas a sondeos (2026-12-07)
+
+- **A1-S1:** La última vez que el destinatario no estaba fue en un conjunto donde la portería no recibía los pedidos; la destinataria estaba llegando y esperó unos 45 minutos estacionado (aprox.). En otros conjuntos se deja en portería.
+- **A1-S2 (cifras aprox.):** unos 30 paquetes por día, que agrupados por dirección o destinatario son unos 10 pedidos (o un poco más); unas 12 horas de trabajo; unos 45 min a 1 h por pedido. Varios paquetes iban a una misma dirección o destinatario.
+- **A1-S3:** En la plataforma, las fotos servían, según supone el autor (no consta), para reclamaciones. Con clientes fuera de plataforma las guardaba para reclamaciones, pero nunca se usaron.
+- **A1-S4:** Sin internet no habría podido confirmar la recogida del encargo.
+
 ## Frases textuales importantes (cortas)
 
 - «suele ser nefasto porque es lenta» (la comunicación en la app)
@@ -80,14 +87,22 @@
 - A1-N17 (P22): notificar cambios o cancelaciones y pedir aceptación.
 - A1-N18 (P21): ver los pedidos disponibles en una lista.
 - A1-N19 (P11, referido): existe soporte para incidencias.
+- A1-N20 (P24, A1-S4): registrar recogida y entrega sin conexión y sincronizar después.
+- A1-N21 (P08): dejar el paquete en portería con constancia (foto) cuando el destinatario no está.
+- A1-N22 (A1-S1): saber cuándo estará disponible el destinatario para no esperar sin información.
+- A1-N23 (A1-S1, P14): registrar los tiempos de espera.
+- A1-N24 (A1-S2): agrupar varios paquetes que van a la misma dirección o destinatario.
 
 ## Limitaciones
 
-- De memoria, una sola persona, una sola zona y moto como medio. Algunas respuestas (P11) son referidas.
+- De memoria, una sola persona, una sola zona y moto como medio. Algunas respuestas (P11 y la supuesta función de las fotos) son referidas o supuestas. Cifras aproximadas.
 
-## Por aclarar (sondeos pendientes)
+## Pendientes de aclarar
 
-1. **P05 y P11 se contradicen:** en P05, el destinatario ausente «suele ser normal»; en P11, «nunca ha sucedido». Cuéntame la última vez que no estaba: ¿qué hiciste y cuánto esperaste?
-2. **Cifras aprox.** en P02 y P08: pedidos por día, horas de trabajo y tiempo típico de un pedido.
-3. **P09:** ¿qué se hacía con las fotos? ¿Se usaron alguna vez para aclarar una duda?
-4. **P24:** ¿qué habría pasado si no volvía el internet?
+1. Menor: en P11 dice que «nunca ha sucedido» una entrega no completada, y en A1-S1 que el destinatario no estaba y esperó 45 min. Se interpreta que la entrega siempre terminó completándose; por confirmar con el autor.
+
+## Control de cambios
+
+| Fecha | Cambio |
+| :---: | :---: |
+| 2026-12-07 | Versión inicial y actualización con respuestas a sondeos A1-S1 a A1-S4. |

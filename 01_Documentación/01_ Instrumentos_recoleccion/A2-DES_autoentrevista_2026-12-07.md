@@ -22,6 +22,13 @@
 - **P20:** Revisa que esté bien sellado y con su nombre. Nunca ha llegado en mal estado, por lo que no sabe cómo proceder.
 - **P28 y P29:** N/A.
 
+## Respuestas a sondeos (2026-12-07)
+
+- **A2-S1:** Lo de paquetes dañados (P05 y P20) es **referido**: lo vivió otra persona. El autor nunca ha tenido un paquete dañado.
+- **A2-S2:** Una sola vez llamó, porque el pedido no llegó en la franja de hora acordada. El asesor pide el código, informa el estado del pedido, del repartidor y las novedades, pero normalmente solo repite lo que ya se ve en la plataforma; por eso «no suele ser tan eficiente».
+- **A2-S3:** Si está en casa, recoge el paquete en unos 5 minutos; si no, puede pasar hasta unas 6 horas. Nunca ha pasado que no lo encuentre en portería.
+- **A2-S4:** Pedidos normales: 1 o 2 por mes como máximo. En épocas de renovación o compra de vehículo: 5 a 10 pedidos.
+
 ## Frases textuales importantes (cortas)
 
 - «dependo de la confianza de que la transportadora lo entregue»
@@ -37,14 +44,23 @@
 - A2-N07 (P05, referido): reportar daños con fotos y obtener reposición o reembolso.
 - A2-N08 (P20): saber qué hacer si llega mal (no lo sabe).
 - A2-N09 (P07, referido): conocer la política de reintentos y devolución.
+- A2-N10 (P12, A2-S2): atención con información más útil que el estado que la plataforma ya muestra (novedades del pedido y del repartidor).
+- A2-N11 (A2-S3): recoger el paquete en portería sin depender de una hora fija (el tiempo varía entre 5 minutos y 6 horas).
+
+## Hipótesis por validar (no dichas por el autor)
+
+- Notificación proactiva de retraso cuando se pasa de la franja horaria acordada.
 
 ## Limitaciones
 
-- De memoria, una sola persona y un solo tipo de entorno (conjunto con portería). P05 y P07 son referidos.
+- De memoria, una sola persona y un solo tipo de entorno (conjunto con portería). P05, P07 y P20 son referidos.
 
-## Por aclarar (sondeos pendientes)
+## Pendientes de aclarar
 
-1. **P05 y P20:** describes lo que suele pasar con un paquete dañado, pero dices que nunca te ha pasado. ¿Lo viviste alguna vez o lo conoces por otra persona?
-2. **P12:** cuéntame la última vez que quisiste saber dónde estaba tu paquete: ¿llamaste?, ¿qué pasó?
-3. **P19:** ¿cuánto tardas en recogerlo desde que te avisan? ¿Alguna vez no estaba en portería?
-4. **P01:** frecuencia aproximada de pedidos por mes.
+- Ninguno crítico.
+
+## Control de cambios
+
+| Fecha | Cambio |
+| :---: | :---: |
+| 2026-12-07 | Versión inicial y actualización con respuestas a sondeos A2-S1 a A2-S4. |
