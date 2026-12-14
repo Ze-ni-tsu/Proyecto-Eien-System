@@ -5,7 +5,6 @@
 - **Mi rol:** asistente de ventas, que participaba en la recepción.
 - **Contexto:** tienda de una cadena de retail A (sin nombres). Los pedidos llegan desde una central distribuidora en camiones con estibas.
 - **Preguntas usadas:** P01, P03, P04, P05, P07, P09, P10, P12 a P15, P27, P28 y P29 (guía v2).
-- **Nota:** organizada con asistencia de IA a partir de lo escrito por el autor; no se agregó información.
 
 ## Proceso observado (pasos en orden)
 

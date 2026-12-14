@@ -34,21 +34,7 @@
 - Repositorio con estructura GFPI y README.
 - Práctica de Python en [practicas_fase0](https://github.com/Ze-ni-tsu/Proyecto-Eien-System/tree/main/03_Desarrollo/01_C%C3%B3digo_Fuente/practicas_fase0).
 - Script SQL en [Scripts_BD](https://github.com/Ze-ni-tsu/Proyecto-Eien-System/tree/main/03_Desarrollo/02_Scripts_BD).
-- Tablero de Trello y registro en Clockify.
-
-### Horas
-
-| Tarea | Plan (h) | Real (h) |
-| :---: | :---: | :---: |
-| Trello y Clockify | 1,5 | 0,5 |
-| Terminal y Git | 4 | 2,3 |
-| Python básico | 8 | 2,4 |
-| Programa CSV | 3 | 2 |
-| SQL | 3 | 1,3 |
-| Cierre | 0,5 | 0,5 |
-| **Total** | **20** | **9** |
-
-Mayor desviación: Python básico, plan 8 h y real 2,4 h (−5,6 h), por tener conocimientos básicos previos al desarrollo de los ejercicios.
+- Tablero de Trello.
 
 ### Decisiones
 

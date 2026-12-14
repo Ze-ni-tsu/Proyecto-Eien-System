@@ -4,7 +4,6 @@
 - **Rol:** quien entrega mercancía en moto, desde hace unos 2 años.
 - **Contexto:** pedidos por plataformas de mensajería por app y, con clientes frecuentes, también fuera de la plataforma.
 - **Preguntas usadas:** P01 a P15, P21 a P26, P28 y P29 (guía v2). P06 no aplica.
-- **Nota:** organizada con asistencia de IA a partir de lo escrito por el autor; no se agregó información.
 
 ## Notas por momento
 
