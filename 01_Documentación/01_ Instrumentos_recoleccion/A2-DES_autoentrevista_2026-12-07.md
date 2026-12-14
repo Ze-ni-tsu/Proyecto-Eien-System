@@ -3,7 +3,7 @@
 - **Tipo de fuente:** autoentrevista (experiencia propia, retrospectiva).
 - **Rol:** destinatario de compras por plataformas en línea, desde hace unos 4 años; vive en conjunto residencial.
 - **Preguntas usadas:** P01, P03, P05, P07, P09, P10, P12 a P15, P18 a P20, P28 y P29.
-- **Nota:** organizada con asistencia de IA a partir de lo escrito por el autor; no se agregó información. Lo marcado «referido» no lo vivió directamente.
+- **Nota:** Lo marcado «referido» no lo vivió directamente.
 
 ## Notas por momento
 

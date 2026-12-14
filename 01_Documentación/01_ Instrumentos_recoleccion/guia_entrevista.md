@@ -114,5 +114,5 @@ Agradecer.
 
 | Versión | Fecha | Cambios y motivo |
 | :---: | :---: | :---: |
-| v2 | 2026-12-06 | Preguntas reformuladas como historias, sin inducir y con una sola idea. Códigos por tipo y rol, matriz de uso por rol y versión corta. Aportes de David Alejandro Meyer Romero: detectó el supuesto de usar una app (P24 y P25), propuso los temas del medio de transporte (P26) y de pérdida o daño (sondeo de control). Redacción asistida por IA. |
+| v2 | 2026-12-06 | Preguntas reformuladas como historias, sin inducir y con una sola idea. Códigos por tipo y rol, matriz de uso por rol y versión corta. Aportes de David Alejandro Meyer Romero: detectó el supuesto de usar una app (P24 y P25), propuso los temas del medio de transporte (P26) y de pérdida o daño (sondeo de control). |
 | v1 | 2026-12-06 | Versión inicial. |
