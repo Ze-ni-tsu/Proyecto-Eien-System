@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_P02TOBE" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:collaboration id="Collab_P02TOBE"><bpmn:participant id="Part_P02TOBE" name="P02 · Entrega con evidencia · TO-BE (Eien-System)" processRef="Proc_P02TOBE" /></bpmn:collaboration>
+  <bpmn:process id="Proc_P02TOBE" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_P02TOBE">
+      <bpmn:lane id="Lane_P02TOBE_0" name="Conductor">
+        <bpmn:flowNodeRef>s0</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>g1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t6</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>g2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t5b</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_P02TOBE_1" name="Eien-System">
+        <bpmn:flowNodeRef>t2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t7</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>e2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t5</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t8</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t11</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>e3</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_P02TOBE_2" name="Destinatario">
+        <bpmn:flowNodeRef>g3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>e1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t10</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="s0" name="Inicia la ruta del día">
+      <bpmn:outgoing>Flow_P02TOBE_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="t2" name="Avisar al destinatario: va en camino (franja estimada)">
+      <bpmn:incoming>Flow_P02TOBE_1</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t3" name="Llegar y marcar «llegado»">
+      <bpmn:incoming>Flow_P02TOBE_2</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_3</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="g1" name="¿Se puede entregar?">
+      <bpmn:incoming>Flow_P02TOBE_3</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_4</bpmn:outgoing>
+      <bpmn:outgoing>Flow_P02TOBE_5</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="t4" name="Capturar evidencia (foto o firma)">
+      <bpmn:incoming>Flow_P02TOBE_4</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_6</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t6" name="Registrar el intento fallido y su motivo">
+      <bpmn:incoming>Flow_P02TOBE_5</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_10</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="g2" name="¿Hay conexión?">
+      <bpmn:incoming>Flow_P02TOBE_6</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_7</bpmn:outgoing>
+      <bpmn:outgoing>Flow_P02TOBE_8</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="t7" name="Programar el siguiente intento y avisar">
+      <bpmn:incoming>Flow_P02TOBE_10</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_11</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="e2" name="Intento fallido registrado">
+      <bpmn:incoming>Flow_P02TOBE_11</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="t5b" name="Guardar en el teléfono y sincronizar luego">
+      <bpmn:incoming>Flow_P02TOBE_8</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_9</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t5" name="Registrar la entrega con su evidencia">
+      <bpmn:incoming>Flow_P02TOBE_7</bpmn:incoming>
+      <bpmn:incoming>Flow_P02TOBE_9</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_12</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t8" name="Enviar la constancia al destinatario y al remitente">
+      <bpmn:incoming>Flow_P02TOBE_12</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_13</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="g3" name="¿El paquete llegó bien?">
+      <bpmn:incoming>Flow_P02TOBE_13</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_14</bpmn:outgoing>
+      <bpmn:outgoing>Flow_P02TOBE_15</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="e1" name="Entrega confirmada">
+      <bpmn:incoming>Flow_P02TOBE_14</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="t10" name="Reportar el problema desde el seguimiento">
+      <bpmn:incoming>Flow_P02TOBE_15</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_16</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t11" name="Registrar la novedad y avisar al despachador">
+      <bpmn:incoming>Flow_P02TOBE_16</bpmn:incoming>
+      <bpmn:outgoing>Flow_P02TOBE_17</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="e3" name="Reclamo en trámite">
+      <bpmn:incoming>Flow_P02TOBE_17</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_P02TOBE_1" sourceRef="s0" targetRef="t2" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_2" sourceRef="t2" targetRef="t3" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_3" sourceRef="t3" targetRef="g1" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_4" sourceRef="g1" targetRef="t4" name="Sí" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_5" sourceRef="g1" targetRef="t6" name="No" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_6" sourceRef="t4" targetRef="g2" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_7" sourceRef="g2" targetRef="t5" name="Sí" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_8" sourceRef="g2" targetRef="t5b" name="No" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_9" sourceRef="t5b" targetRef="t5" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_10" sourceRef="t6" targetRef="t7" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_11" sourceRef="t7" targetRef="e2" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_12" sourceRef="t5" targetRef="t8" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_13" sourceRef="t8" targetRef="g3" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_14" sourceRef="g3" targetRef="e1" name="Sí" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_15" sourceRef="g3" targetRef="t10" name="No" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_16" sourceRef="t10" targetRef="t11" />
+    <bpmn:sequenceFlow id="Flow_P02TOBE_17" sourceRef="t11" targetRef="e3" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_P02TOBE"><bpmndi:BPMNPlane id="Plane_P02TOBE" bpmnElement="Collab_P02TOBE">
+    <bpmndi:BPMNShape id="Part_P02TOBE_di" bpmnElement="Part_P02TOBE" isHorizontal="true"><dc:Bounds x="100" y="80" width="2030" height="750" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_P02TOBE_0_di" bpmnElement="Lane_P02TOBE_0" isHorizontal="true"><dc:Bounds x="130" y="80" width="2000" height="250" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_P02TOBE_1_di" bpmnElement="Lane_P02TOBE_1" isHorizontal="true"><dc:Bounds x="130" y="330" width="2000" height="250" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="Lane_P02TOBE_2_di" bpmnElement="Lane_P02TOBE_2" isHorizontal="true"><dc:Bounds x="130" y="580" width="2000" height="250" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="s0_di" bpmnElement="s0"><dc:Bounds x="212" y="187" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="175" y="227" width="110" height="40" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t2_di" bpmnElement="t2"><dc:Bounds x="324" y="424" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t3_di" bpmnElement="t3"><dc:Bounds x="474" y="174" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g1_di" bpmnElement="g1" isMarkerVisible="true"><dc:Bounds x="655" y="180" width="50" height="50" /><bpmndi:BPMNLabel><dc:Bounds x="625" y="136" width="110" height="40" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t4_di" bpmnElement="t4"><dc:Bounds x="774" y="124" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t6_di" bpmnElement="t6"><dc:Bounds x="774" y="229" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g2_di" bpmnElement="g2" isMarkerVisible="true"><dc:Bounds x="955" y="130" width="50" height="50" /><bpmndi:BPMNLabel><dc:Bounds x="925" y="86" width="110" height="40" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t7_di" bpmnElement="t7"><dc:Bounds x="924" y="424" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="e2_di" bpmnElement="e2"><dc:Bounds x="1112" y="492" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="1075" y="532" width="110" height="40" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t5b_di" bpmnElement="t5b"><dc:Bounds x="1074" y="224" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t5_di" bpmnElement="t5"><dc:Bounds x="1224" y="424" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t8_di" bpmnElement="t8"><dc:Bounds x="1374" y="424" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="g3_di" bpmnElement="g3" isMarkerVisible="true"><dc:Bounds x="1555" y="680" width="50" height="50" /><bpmndi:BPMNLabel><dc:Bounds x="1525" y="636" width="110" height="40" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="e1_di" bpmnElement="e1"><dc:Bounds x="1712" y="647" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="1675" y="687" width="110" height="40" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t10_di" bpmnElement="t10"><dc:Bounds x="1674" y="729" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="t11_di" bpmnElement="t11"><dc:Bounds x="1824" y="424" width="112" height="62" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="e3_di" bpmnElement="e3"><dc:Bounds x="2012" y="437" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="1975" y="477" width="110" height="40" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_1_di" bpmnElement="Flow_P02TOBE_1">
+      <di:waypoint x="248" y="205" />
+      <di:waypoint x="296" y="205" />
+      <di:waypoint x="296" y="455" />
+      <di:waypoint x="324" y="455" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_2_di" bpmnElement="Flow_P02TOBE_2">
+      <di:waypoint x="436" y="455" />
+      <di:waypoint x="530" y="455" />
+      <di:waypoint x="530" y="236" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_3_di" bpmnElement="Flow_P02TOBE_3">
+      <di:waypoint x="586" y="205" />
+      <di:waypoint x="655" y="205" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_4_di" bpmnElement="Flow_P02TOBE_4">
+      <di:waypoint x="705" y="205" />
+      <di:waypoint x="746" y="205" />
+      <di:waypoint x="746" y="155" />
+      <di:waypoint x="774" y="155" />
+      <bpmndi:BPMNLabel><dc:Bounds x="711" y="187" width="40" height="14" /></bpmndi:BPMNLabel>
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_5_di" bpmnElement="Flow_P02TOBE_5">
+      <di:waypoint x="680" y="230" />
+      <di:waypoint x="680" y="260" />
+      <di:waypoint x="774" y="260" />
+      <bpmndi:BPMNLabel><dc:Bounds x="686" y="234" width="40" height="14" /></bpmndi:BPMNLabel>
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_6_di" bpmnElement="Flow_P02TOBE_6">
+      <di:waypoint x="886" y="155" />
+      <di:waypoint x="955" y="155" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_7_di" bpmnElement="Flow_P02TOBE_7">
+      <di:waypoint x="1005" y="155" />
+      <di:waypoint x="1280" y="155" />
+      <di:waypoint x="1280" y="424" />
+      <bpmndi:BPMNLabel><dc:Bounds x="1011" y="137" width="40" height="14" /></bpmndi:BPMNLabel>
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_8_di" bpmnElement="Flow_P02TOBE_8">
+      <di:waypoint x="980" y="180" />
+      <di:waypoint x="980" y="255" />
+      <di:waypoint x="1074" y="255" />
+      <bpmndi:BPMNLabel><dc:Bounds x="986" y="184" width="40" height="14" /></bpmndi:BPMNLabel>
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_9_di" bpmnElement="Flow_P02TOBE_9">
+      <di:waypoint x="1186" y="255" />
+      <di:waypoint x="1196" y="255" />
+      <di:waypoint x="1196" y="455" />
+      <di:waypoint x="1224" y="455" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_10_di" bpmnElement="Flow_P02TOBE_10">
+      <di:waypoint x="886" y="260" />
+      <di:waypoint x="896" y="260" />
+      <di:waypoint x="896" y="455" />
+      <di:waypoint x="924" y="455" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_11_di" bpmnElement="Flow_P02TOBE_11">
+      <di:waypoint x="1036" y="455" />
+      <di:waypoint x="1084" y="455" />
+      <di:waypoint x="1084" y="510" />
+      <di:waypoint x="1112" y="510" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_12_di" bpmnElement="Flow_P02TOBE_12">
+      <di:waypoint x="1336" y="455" />
+      <di:waypoint x="1374" y="455" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_13_di" bpmnElement="Flow_P02TOBE_13">
+      <di:waypoint x="1486" y="455" />
+      <di:waypoint x="1527" y="455" />
+      <di:waypoint x="1527" y="705" />
+      <di:waypoint x="1555" y="705" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_14_di" bpmnElement="Flow_P02TOBE_14">
+      <di:waypoint x="1605" y="705" />
+      <di:waypoint x="1684" y="705" />
+      <di:waypoint x="1684" y="665" />
+      <di:waypoint x="1712" y="665" />
+      <bpmndi:BPMNLabel><dc:Bounds x="1611" y="687" width="40" height="14" /></bpmndi:BPMNLabel>
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_15_di" bpmnElement="Flow_P02TOBE_15">
+      <di:waypoint x="1580" y="730" />
+      <di:waypoint x="1580" y="760" />
+      <di:waypoint x="1674" y="760" />
+      <bpmndi:BPMNLabel><dc:Bounds x="1586" y="734" width="40" height="14" /></bpmndi:BPMNLabel>
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_16_di" bpmnElement="Flow_P02TOBE_16">
+      <di:waypoint x="1786" y="760" />
+      <di:waypoint x="1880" y="760" />
+      <di:waypoint x="1880" y="486" />
+    </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Flow_P02TOBE_17_di" bpmnElement="Flow_P02TOBE_17">
+      <di:waypoint x="1936" y="455" />
+      <di:waypoint x="2012" y="455" />
+    </bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>
